@@ -5,21 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Christopher Uzoma | Applied Mathematics</title>
+    <title>Christopher Uzoma</title>
 
-    <meta name="description"
-          content="Academic portfolio of Christopher Uzoma, Applied Mathematics student interested in computational science, numerical analysis and scientific machine learning.">
+    <!-- LaTeX-inspired academic typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
-        :root {
-            --background: #0b1120;
-            --surface: #111c30;
-            --text: #e8edf7;
-            --muted: #a0aec0;
-            --accent: #65b5ff;
-            --border: #263650;
-        }
-
         * {
             margin: 0;
             padding: 0;
@@ -31,210 +24,149 @@
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont,
-                         "Segoe UI", sans-serif;
-            background: var(--background);
-            color: var(--text);
-            line-height: 1.7;
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none;
+            background: #ffffff;
+            color: #222222;
+            font-family: "STIX Two Text", "Latin Modern Roman",
+                         "Computer Modern", Georgia, serif;
+            font-size: 17px;
+            line-height: 1.75;
         }
 
         .container {
-            width: min(1050px, 88%);
-            margin: auto;
+            max-width: 780px;
+            width: 90%;
+            margin: 0 auto;
         }
 
         nav {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 25px 0;
-            border-bottom: 1px solid var(--border);
+            padding: 28px 0;
+            border-bottom: 1px solid #e5e5e5;
         }
 
         .logo {
+            font-size: 21px;
             font-weight: 700;
-            font-size: 1.15rem;
-            letter-spacing: 1px;
-        }
-
-        .logo span {
-            color: var(--accent);
+            color: #222;
+            text-decoration: none;
         }
 
         .nav-links {
             display: flex;
-            gap: 25px;
-            font-size: 0.9rem;
-            color: var(--muted);
+            gap: 22px;
+            font-size: 15px;
         }
 
-        .nav-links a:hover {
-            color: var(--accent);
+        a {
+            color: #245a91;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .nav-links a {
+            color: #555;
         }
 
         .hero {
-            padding: 110px 0 100px;
-            max-width: 800px;
-        }
-
-        .eyebrow {
-            color: var(--accent);
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            font-size: 0.8rem;
-            font-weight: 600;
+            padding: 85px 0 65px;
         }
 
         h1 {
-            font-size: clamp(2.8rem, 7vw, 5rem);
-            line-height: 1.1;
-            margin: 22px 0;
-            letter-spacing: -2px;
-        }
-
-        h1 span {
-            color: var(--accent);
-        }
-
-        .hero p {
-            color: var(--muted);
-            font-size: 1.15rem;
-            max-width: 680px;
-        }
-
-        .buttons {
-            display: flex;
-            gap: 15px;
-            margin-top: 32px;
-            flex-wrap: wrap;
-        }
-
-        .button {
-            padding: 11px 22px;
-            border: 1px solid var(--accent);
-            border-radius: 6px;
-            color: var(--accent);
-            font-size: 0.9rem;
-            transition: 0.2s;
-        }
-
-        .button.primary {
-            background: var(--accent);
-            color: var(--background);
+            font-size: clamp(38px, 6vw, 52px);
             font-weight: 600;
+            letter-spacing: -1px;
+            line-height: 1.2;
+            margin-bottom: 12px;
         }
 
-        .button:hover {
-            transform: translateY(-3px);
-            opacity: 0.85;
-        }
-
-        section {
-            padding: 65px 0;
-            border-top: 1px solid var(--border);
-        }
-
-        .section-label {
-            color: var(--accent);
-            font-size: 0.8rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 10px;
-        }
-
-        h2 {
-            font-size: 2rem;
+        .subtitle {
+            font-size: 19px;
+            color: #555;
             margin-bottom: 25px;
         }
 
-        .about-text {
-            color: var(--muted);
-            max-width: 780px;
+        .hero-description {
+            max-width: 680px;
         }
 
-        .interests {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 18px;
-            margin-top: 28px;
+        .links {
+            margin-top: 24px;
+            font-size: 15px;
         }
 
-        .card {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 9px;
-            padding: 23px;
-            transition: 0.2s;
+        .links span {
+            color: #aaa;
+            margin: 0 9px;
         }
 
-        .card:hover {
-            border-color: var(--accent);
-            transform: translateY(-4px);
+        section {
+            padding: 35px 0;
+            border-top: 1px solid #e5e5e5;
         }
 
-        .card h3 {
-            font-size: 1.05rem;
-            margin-bottom: 10px;
+        h2 {
+            font-size: 25px;
+            font-weight: 600;
+            margin-bottom: 18px;
         }
 
-        .card p {
-            color: var(--muted);
-            font-size: 0.92rem;
+        h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 3px;
         }
 
-        .education-item {
-            padding: 20px 0;
-            border-bottom: 1px solid var(--border);
+        p {
+            margin-bottom: 14px;
         }
 
-        .education-item h3 {
-            font-size: 1.1rem;
+        .muted {
+            color: #666;
         }
 
-        .education-item p {
-            color: var(--muted);
+        .entry {
+            margin-bottom: 23px;
         }
 
         .date {
-            color: var(--accent);
-            font-size: 0.85rem;
+            color: #777;
+            font-size: 15px;
         }
 
-        .project-link {
-            display: inline-block;
-            margin-top: 15px;
-            color: var(--accent);
-            font-size: 0.9rem;
+        ul {
+            padding-left: 23px;
+        }
+
+        li {
+            margin-bottom: 7px;
         }
 
         footer {
-            border-top: 1px solid var(--border);
-            padding: 30px 0;
-            color: var(--muted);
-            font-size: 0.85rem;
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 12px;
+            border-top: 1px solid #e5e5e5;
+            padding: 25px 0 40px;
+            color: #777;
+            font-size: 14px;
         }
 
         @media (max-width: 600px) {
+            nav {
+                align-items: flex-start;
+                gap: 15px;
+                flex-direction: column;
+            }
+
             .nav-links {
-                gap: 12px;
-                font-size: 0.78rem;
+                flex-wrap: wrap;
+                gap: 15px;
             }
 
             .hero {
-                padding: 75px 0;
-            }
-
-            h1 {
-                letter-spacing: -1px;
+                padding: 60px 0 45px;
             }
         }
     </style>
@@ -245,7 +177,7 @@
 <div class="container">
 
     <nav>
-        <a href="#" class="logo">CU<span>.</span></a>
+        <a href="#" class="logo">Christopher Uzoma</a>
 
         <div class="nav-links">
             <a href="#about">About</a>
@@ -256,168 +188,116 @@
     </nav>
 
     <header class="hero">
-        <div class="eyebrow">Applied Mathematics · Computational Science</div>
+        <h1>Christopher Uzoma</h1>
 
-        <h1>
-            Christopher<br>
-            <span>Uzoma.</span>
-        </h1>
+        <div class="subtitle">
+            Applied Mathematics · Computational Science
+        </div>
 
-        <p>
-            Exploring the intersection of mathematics, computation
-            and engineering. Interested in numerical analysis,
-            scientific machine learning and mathematical modelling
-            of physical systems.
+        <p class="hero-description">
+            I am a Master's student in Applied Mathematics at
+            KTH Royal Institute of Technology. My interests lie
+            at the intersection of mathematics, computation and
+            engineering, particularly numerical analysis,
+            scientific machine learning and mathematical
+            modelling of physical systems.
         </p>
 
-        <div class="buttons">
-            <a href="#research" class="button primary">
-                Explore my interests
-            </a>
-
-            <a href="https://github.com/ChristopherUzoma"
-               class="button" target="_blank">
-                GitHub profile ↗
-            </a>
+        <div class="links">
+            <a href="https://github.com/ChristopherUzoma">GitHub</a>
+            <span>·</span>
+            <a href="#research">Research interests</a>
+            <span>·</span>
+            <a href="#projects">Projects</a>
         </div>
     </header>
 
     <section id="about">
-        <div class="section-label">01 / About</div>
-        <h2>About me</h2>
+        <h2>About</h2>
 
-        <p class="about-text">
-            I am a Master's student in Applied Mathematics at
-            KTH Royal Institute of Technology, with a background
-            in Mechanical Engineering.
+        <p>
+            My academic background is in Mechanical Engineering,
+            and I am currently pursuing graduate studies in
+            Applied and Computational Mathematics.
+        </p>
 
-            My academic interests lie in understanding how
-            mathematical structures and computational methods
-            can be used to model, analyse and solve complex
-            engineering problems.
-
-            I am particularly interested in bridging mathematical
-            modelling, numerical simulation and machine learning.
+        <p>
+            I am interested in understanding how mathematical
+            structures, numerical algorithms and computational
+            methods can be used to model and solve complex
+            problems in science and engineering.
         </p>
     </section>
 
     <section id="research">
-        <div class="section-label">02 / Research</div>
         <h2>Research interests</h2>
 
-        <div class="interests">
-
-            <div class="card">
-                <h3>Numerical Analysis</h3>
-                <p>
-                    Numerical methods for differential equations,
-                    matrix computations and the stability and
-                    accuracy of numerical algorithms.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Scientific Machine Learning</h3>
-                <p>
-                    Integrating mathematical structure,
-                    physical constraints and data-driven
-                    learning in computational models.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Computational Fluid Dynamics</h3>
-                <p>
-                    Mathematical modelling, numerical simulation
-                    and computational analysis of fluid flows.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Applied Mathematics</h3>
-                <p>
-                    Differential equations, optimisation,
-                    probability, linear algebra and mathematical
-                    modelling.
-                </p>
-            </div>
-
-        </div>
+        <ul>
+            <li>Numerical analysis and scientific computing</li>
+            <li>Scientific machine learning and physics-informed learning</li>
+            <li>Partial differential equations and mathematical modelling</li>
+            <li>Computational fluid dynamics</li>
+            <li>Numerical linear algebra and optimisation</li>
+        </ul>
     </section>
 
     <section id="education">
-        <div class="section-label">03 / Education</div>
         <h2>Education</h2>
 
-        <div class="education-item">
-            <div class="date">Current</div>
+        <div class="entry">
             <h3>KTH Royal Institute of Technology</h3>
-            <p>MSc Applied and Computational Mathematics</p>
+            <p>Master's Programme in Applied and Computational Mathematics</p>
+            <div class="date">Current</div>
         </div>
 
-        <div class="education-item">
-            <div class="date">Previous</div>
-            <h3>University of Leicester</h3>
-            <p>MSc Advanced Mechanical Engineering</p>
-        </div>
-
-        <div class="education-item">
-            <div class="date">2018 – 2023</div>
+        <div class="entry">
             <h3>Coventry University</h3>
             <p>BEng Mechanical Engineering · First Class Honours</p>
+            <div class="date">2018 – 2023</div>
         </div>
     </section>
 
     <section id="projects">
-        <div class="section-label">04 / Projects</div>
         <h2>Selected projects</h2>
 
-        <div class="interests">
+        <div class="entry">
+            <h3>Numerical Methods</h3>
+            <p>
+                MATLAB implementations of numerical methods
+                for differential equations, numerical analysis
+                and computational mathematics.
+            </p>
+            <a href="https://github.com/ChristopherUzoma">
+                GitHub repository →
+            </a>
+        </div>
 
-            <div class="card">
-                <h3>Numerical Methods</h3>
-                <p>
-                    MATLAB implementations of numerical methods
-                    for differential equations and computational
-                    mathematics.
-                </p>
-                <a class="project-link"
-                   href="https://github.com/ChristopherUzoma">
-                    View on GitHub ↗
-                </a>
-            </div>
+        <div class="entry">
+            <h3>Formal Mathematical Proofs</h3>
+            <p>
+                Exploring formal verification and mathematical
+                theorem proving using Lean 4.
+            </p>
+            <a href="https://lean-lang.org/">
+                Lean 4 →
+            </a>
+        </div>
 
-            <div class="card">
-                <h3>Mathematical Proofs</h3>
-                <p>
-                    Exploring formal verification of mathematical
-                    statements and theorem proving with Lean 4.
-                </p>
-                <a class="project-link"
-                   href="https://lean-lang.org/">
-                    Explore Lean 4 ↗
-                </a>
-            </div>
-
-            <div class="card">
-                <h3>Thermal Management</h3>
-                <p>
-                    CFD analysis, conjugate heat transfer and
-                    machine-learning-assisted performance
-                    prediction for industrial resistor banks.
-                </p>
-                <a class="project-link"
-                   href="https://github.com/ChristopherUzoma">
-                    View GitHub profile ↗
-                </a>
-            </div>
-
+        <div class="entry">
+            <h3>Thermal Management and CFD</h3>
+            <p>
+                Computational fluid dynamics, conjugate heat
+                transfer and machine-learning-assisted
+                performance prediction for industrial resistor banks.
+            </p>
+            <a href="https://github.com/ChristopherUzoma">
+                GitHub profile →
+            </a>
         </div>
     </section>
 
     <footer>
-        <span>© 2026 Christopher Uzoma</span>
-        <span>Built with curiosity and mathematics.</span>
+        © 2026 Christopher Uzoma
     </footer>
 
 </div>
